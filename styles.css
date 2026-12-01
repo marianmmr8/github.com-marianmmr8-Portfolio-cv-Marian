@@ -124,6 +124,11 @@ a { color: var(--accent); }
 .intro { color: var(--muted); margin: 0; font-size: 17px; }
 .skills { display: flex; flex-wrap: wrap; gap: 9px; margin: 4px 0 0; padding: 0; list-style: none; }
 .skills li { border: 1px solid var(--rule); border-radius: 999px; padding: 6px 13px; background: var(--paper); font-size: 14px; font-weight: 700; }
+.skills .skill-featured {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-ink);
+}
 .about { border-top: 1px solid var(--rule); padding-top: 18px; color: var(--muted); }
 .about p { margin: 0; }
 .about strong { color: var(--fg); }
